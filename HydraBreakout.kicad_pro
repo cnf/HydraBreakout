@@ -505,33 +505,39 @@
         "wire_width": 6
       },
       {
+        "name": "1V1",
+        "pcb_color": "rgb(255, 0, 219)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
         "name": "3V3",
         "pcb_color": "rgb(255, 103, 0)",
-        "priority": 6,
+        "priority": 7,
         "schematic_color": "rgba(0, 0, 0, 0.000)"
       },
       {
         "name": "DCDC",
         "pcb_color": "rgba(255, 0, 13, 0.600)",
-        "priority": 5,
+        "priority": 6,
         "schematic_color": "rgba(0, 0, 0, 0.000)"
       },
       {
         "name": "Data HS",
         "pcb_color": "rgba(8, 0, 255, 0.600)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)"
       },
       {
         "name": "Data LS",
         "pcb_color": "rgba(181, 0, 255, 0.600)",
-        "priority": 3,
+        "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)"
       },
       {
         "name": "Data MS",
         "pcb_color": "rgba(101, 0, 231, 0.600)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)"
       },
       {
@@ -542,7 +548,7 @@
         "microvia_drill": 0.15,
         "name": "GND",
         "pcb_color": "rgba(128, 77, 0, 0.400)",
-        "priority": 8,
+        "priority": 9,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
         "via_diameter": 0.6,
@@ -551,19 +557,19 @@
       {
         "name": "HILO",
         "pcb_color": "rgba(228, 0, 255, 0.600)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)"
       },
       {
         "name": "USB",
         "pcb_color": "rgb(0, 95, 255)",
-        "priority": 7,
+        "priority": 8,
         "schematic_color": "rgba(0, 0, 0, 0.000)"
       },
       {
         "name": "VDC",
         "pcb_color": "rgba(194, 194, 0, 0.600)",
-        "priority": 4,
+        "priority": 5,
         "schematic_color": "rgba(0, 0, 0, 0.000)"
       }
     ],
@@ -624,6 +630,10 @@
       {
         "netclass": "Data HS",
         "pattern": "*SPI*"
+      },
+      {
+        "netclass": "1V1",
+        "pattern": "*+1V1"
       }
     ]
   },

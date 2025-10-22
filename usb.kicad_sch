@@ -6199,8 +6199,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+VUSB"
-			(at 76.2 27.9399 90)
+		(property "Value" "+VBUS"
+			(at 74.93 27.9399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6597,7 +6597,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+VUSB"
+		(property "Value" "+VBUS"
 			(at 60.96 35.56 0)
 			(effects
 				(font
@@ -6728,7 +6728,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+VUSB"
+		(property "Value" "+VBUS"
 			(at 68.58 119.888 90)
 			(effects
 				(font

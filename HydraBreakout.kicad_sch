@@ -205,264 +205,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x06"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "J"
-				(at 0 7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x06"
-				(at 0 -10.16 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Conn_01x06_1_1"
-				(rectangle
-					(start -1.27 6.35)
-					(end 1.27 -8.89)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -7.493)
-					(end 0 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -7.62 0)
-					(length 3.81)
-					(name "Pin_6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_01x08"
 			(pin_names
 				(offset 1.016)
@@ -769,380 +511,6 @@
 						)
 					)
 					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector_Generic:Conn_02x05_Odd_Even"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "J"
-				(at 1.27 7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_02x05_Odd_Even"
-				(at 1.27 -7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_2x??_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Conn_02x05_Odd_Even_1_1"
-				(rectangle
-					(start -1.27 6.35)
-					(end 3.81 -6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 5.207)
-					(end 2.54 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 2.667)
-					(end 2.54 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 0.127)
-					(end 2.54 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -2.413)
-					(end 2.54 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -4.953)
-					(end 2.54 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 5.08 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 2.54 180)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 3.81)
-					(name "Pin_6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 3.81)
-					(name "Pin_8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -5.08 180)
-					(length 3.81)
-					(name "Pin_10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3956,6 +3324,217 @@
 					(at 0 -2.54 90)
 					(length 0.762)
 					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Fuses:LittelFuse_2920L200"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "F"
+				(at 13.97 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "2920L200"
+				(at 13.97 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "2920L030DR"
+				(at 13.97 -96.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/resettable_ptcs/littelfuse_ptc_2920l_datasheet.pdf.pdf"
+				(at 13.97 -196.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "PTC 15V POLYFUSE SURF MOUNT 2920 2A"
+				(at 8.636 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "1.25"
+				(at 13.97 -396.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "LITTELFUSE"
+				(at 13.97 -496.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "2920L200"
+				(at 13.97 -596.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "N/A"
+				(at 13.97 -696.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Littelfuse/2920L200?qs=Uxl2Bcu%2FyGzAjfW6PRTHVA%3D%3D"
+				(at 13.97 -796.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Part Number" ""
+				(at 13.97 -896.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Arrow Price/Stock" ""
+				(at 13.97 -996.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "LittelFuse_2920L200_1_1"
+				(rectangle
+					(start 5.08 1.27)
+					(end 12.7 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.588 -2.032) (xy 7.112 -2.032)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.668 2.032) (xy 7.112 -2.032)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.668 2.032) (xy 12.192 2.032)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7376,22 +6955,28 @@
 		(uuid "1517db4c-ffea-4c9d-b8fa-20d7adcdb06f")
 	)
 	(junction
+		(at 52.07 181.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "289f4eed-e395-4faa-89ee-91c151f7fb1e")
+	)
+	(junction
 		(at 33.02 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2c11b0fa-7c57-438e-beda-301b26081f18")
 	)
 	(junction
-		(at 33.02 181.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2f2202d8-81a3-4a1f-aac6-f0e592f6673d")
-	)
-	(junction
 		(at 189.23 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "62b97035-4f35-4335-afc8-6a0800ee8e8b")
+	)
+	(junction
+		(at 43.18 181.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b5081be-3ac1-495b-9e82-3fdd8c70fd75")
 	)
 	(junction
 		(at 34.29 44.45)
@@ -7412,7 +6997,7 @@
 		(uuid "d0af26c4-ad8b-4e42-b4f0-16699a3e5af8")
 	)
 	(junction
-		(at 53.34 181.61)
+		(at 72.39 181.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e1b10b79-0bce-41d1-986a-8c8991a5dd60")
@@ -7469,7 +7054,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 181.61) (xy 53.34 181.61)
+			(xy 78.74 181.61) (xy 72.39 181.61)
 		)
 		(stroke
 			(width 0)
@@ -7586,6 +7171,16 @@
 			(type default)
 		)
 		(uuid "53b07b0a-236d-40c7-84fd-0c689b5eb259")
+	)
+	(wire
+		(pts
+			(xy 52.07 181.61) (xy 43.18 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "573f62dd-cdf6-470e-97d8-2700e7c6af5e")
 	)
 	(wire
 		(pts
@@ -7709,16 +7304,6 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 181.61) (xy 33.02 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a027107-0423-4f40-9bfe-504de31fd9df")
-	)
-	(wire
-		(pts
 			(xy 231.14 49.53) (xy 224.79 49.53)
 		)
 		(stroke
@@ -7759,7 +7344,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 181.61) (xy 53.34 181.61)
+			(xy 69.85 181.61) (xy 72.39 181.61)
 		)
 		(stroke
 			(width 0)
@@ -7879,7 +7464,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 181.61) (xy 35.56 181.61)
+			(xy 52.07 181.61) (xy 54.61 181.61)
 		)
 		(stroke
 			(width 0)
@@ -9723,88 +9308,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x06")
-		(at 100.33 252.73 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0c938ccc-ea1f-4a9b-86eb-8525e2c7ee75")
-		(property "Reference" "J13"
-			(at 102.87 252.7299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x06"
-			(at 102.87 255.2699 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_Harwin:Harwin_M20-89006xx_1x06_P2.54mm_Horizontal"
-			(at 100.33 252.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 100.33 252.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 100.33 252.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "5"
-			(uuid "74e411bf-1f3d-455b-8114-5cf444c08985")
-		)
-		(pin "2"
-			(uuid "f304d526-7d48-489a-b5af-636d61e3e2ab")
-		)
-		(pin "6"
-			(uuid "34cf18a0-1575-46f4-8e5d-ad11afb06f64")
-		)
-		(pin "1"
-			(uuid "5d1a2d1e-bdd2-47f5-9eef-9b1771bd439b")
-		)
-		(pin "4"
-			(uuid "9d2d09d3-c094-49de-804b-a7f566b66f9d")
-		)
-		(pin "3"
-			(uuid "cb6d5e65-05b4-4db0-bb21-872f39bf96de")
-		)
-		(instances
-			(project ""
-				(path "/471da9a7-6733-439f-a41a-8adda926c032"
-					(reference "J13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 46.99 58.42 90)
 		(unit 1)
@@ -11363,7 +10866,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 33.02 186.69 0)
+		(at 52.07 186.69 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11372,7 +10875,7 @@
 		(fields_autoplaced yes)
 		(uuid "58bcf9f5-8f37-411f-b76c-cce337f1f938")
 		(property "Reference" "#PWR072"
-			(at 33.02 193.04 0)
+			(at 52.07 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11381,7 +10884,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 33.02 190.5 0)
+			(at 52.07 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11389,7 +10892,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 186.69 0)
+			(at 52.07 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11398,7 +10901,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 186.69 0)
+			(at 52.07 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11407,7 +10910,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 33.02 186.69 0)
+			(at 52.07 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11429,7 +10932,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 53.34 186.69 0)
+		(at 72.39 186.69 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11438,7 +10941,7 @@
 		(fields_autoplaced yes)
 		(uuid "599e471e-8e74-499a-a4bf-88ea323b868f")
 		(property "Reference" "#PWR073"
-			(at 53.34 193.04 0)
+			(at 72.39 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11447,7 +10950,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 53.34 190.5 0)
+			(at 72.39 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11455,7 +10958,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 53.34 186.69 0)
+			(at 72.39 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11464,7 +10967,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 186.69 0)
+			(at 72.39 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11473,7 +10976,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 53.34 186.69 0)
+			(at 72.39 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11770,6 +11273,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5VP")
+		(at 43.18 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6a129ab7-6380-49a3-9971-941ed2509f7b")
+		(property "Reference" "#PWR028"
+			(at 43.18 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+VUSB"
+			(at 43.18 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5VP\""
+			(at 43.18 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d01108ec-e2c1-4e61-b5f5-db71ce389bf3")
+		)
+		(instances
+			(project "HydraBreakout"
+				(path "/471da9a7-6733-439f-a41a-8adda926c032"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDD")
 		(at -449.58 160.02 0)
 		(unit 1)
@@ -11928,7 +11497,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+VUSB"
+		(property "Value" "+VBUS"
 			(at 21.59 181.6099 90)
 			(effects
 				(font
@@ -12044,7 +11613,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 53.34 184.15 0)
+		(at 72.39 184.15 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12053,7 +11622,7 @@
 		(fields_autoplaced yes)
 		(uuid "79848e11-018e-443a-8649-7a515929f335")
 		(property "Reference" "C8"
-			(at 55.88 182.8862 0)
+			(at 74.93 182.8862 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12062,7 +11631,7 @@
 			)
 		)
 		(property "Value" "1µF"
-			(at 55.88 185.4262 0)
+			(at 74.93 185.4262 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12071,7 +11640,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12080,7 +11649,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12089,7 +11658,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12098,7 +11667,7 @@
 			)
 		)
 		(property "ESP32" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12107,7 +11676,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12116,7 +11685,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12125,7 +11694,7 @@
 			)
 		)
 		(property "LCSC Part" "C52923"
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12134,7 +11703,7 @@
 			)
 		)
 		(property "Rotation Offset" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12143,7 +11712,7 @@
 			)
 		)
 		(property "Category" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12152,7 +11721,7 @@
 			)
 		)
 		(property "DigiKeyID" "399-C0805C105K4RACTUCT-ND"
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12161,7 +11730,7 @@
 			)
 		)
 		(property "LCSC SPN" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12170,7 +11739,7 @@
 			)
 		)
 		(property "MANUFACTURER" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12179,7 +11748,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12188,7 +11757,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12197,7 +11766,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12206,7 +11775,7 @@
 			)
 		)
 		(property "Manufacturing Status" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12215,7 +11784,7 @@
 			)
 		)
 		(property "Mass" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12224,7 +11793,7 @@
 			)
 		)
 		(property "Mouser SPN" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12233,7 +11802,7 @@
 			)
 		)
 		(property "PARTREV" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12242,7 +11811,7 @@
 			)
 		)
 		(property "Part-DB Footprint" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12251,7 +11820,7 @@
 			)
 		)
 		(property "Part-DB ID" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12260,7 +11829,7 @@
 			)
 		)
 		(property "STANDARD" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12269,7 +11838,7 @@
 			)
 		)
 		(property "lcsc#" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12278,7 +11847,7 @@
 			)
 		)
 		(property "manf" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12287,7 +11856,7 @@
 			)
 		)
 		(property "manf#" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12296,7 +11865,7 @@
 			)
 		)
 		(property "mouser#" ""
-			(at 53.34 184.15 0)
+			(at 72.39 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12532,7 +12101,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ab989bf-6cae-4c1f-878a-07def4c7856e")
@@ -12728,7 +12297,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 33.02 184.15 0)
+		(at 52.07 184.15 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12738,7 +12307,7 @@
 		(fields_autoplaced yes)
 		(uuid "93b1a511-b95c-4b03-a083-2d90d2097094")
 		(property "Reference" "C7"
-			(at 30.48 182.8862 0)
+			(at 49.53 182.8862 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12747,7 +12316,7 @@
 			)
 		)
 		(property "Value" "1µF"
-			(at 30.48 185.4262 0)
+			(at 49.53 185.4262 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12756,7 +12325,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12765,7 +12334,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12774,7 +12343,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12783,7 +12352,7 @@
 			)
 		)
 		(property "ESP32" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12792,7 +12361,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12801,7 +12370,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12810,7 +12379,7 @@
 			)
 		)
 		(property "LCSC Part" "C52923"
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12819,7 +12388,7 @@
 			)
 		)
 		(property "Rotation Offset" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12828,7 +12397,7 @@
 			)
 		)
 		(property "Category" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12837,7 +12406,7 @@
 			)
 		)
 		(property "DigiKeyID" "399-C0805C105K4RACTUCT-ND"
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12846,7 +12415,7 @@
 			)
 		)
 		(property "LCSC SPN" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12855,7 +12424,7 @@
 			)
 		)
 		(property "MANUFACTURER" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12864,7 +12433,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12873,7 +12442,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12882,7 +12451,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12891,7 +12460,7 @@
 			)
 		)
 		(property "Manufacturing Status" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12900,7 +12469,7 @@
 			)
 		)
 		(property "Mass" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12909,7 +12478,7 @@
 			)
 		)
 		(property "Mouser SPN" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12918,7 +12487,7 @@
 			)
 		)
 		(property "PARTREV" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12927,7 +12496,7 @@
 			)
 		)
 		(property "Part-DB Footprint" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12936,7 +12505,7 @@
 			)
 		)
 		(property "Part-DB ID" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12945,7 +12514,7 @@
 			)
 		)
 		(property "STANDARD" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12954,7 +12523,7 @@
 			)
 		)
 		(property "lcsc#" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12963,7 +12532,7 @@
 			)
 		)
 		(property "manf" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12972,7 +12541,7 @@
 			)
 		)
 		(property "manf#" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12981,7 +12550,7 @@
 			)
 		)
 		(property "mouser#" ""
-			(at 33.02 184.15 0)
+			(at 52.07 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13199,7 +12768,7 @@
 	)
 	(symbol
 		(lib_id "HydraBus_1_0_Shield_Template_Rev0-eagle-import:+3V3")
-		(at 62.23 181.61 270)
+		(at 81.28 181.61 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13207,7 +12776,7 @@
 		(dnp no)
 		(uuid "99dc52a9-b50b-4ebd-8ef7-c8c7fab61898")
 		(property "Reference" "#+3V045"
-			(at 62.23 181.61 0)
+			(at 81.28 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13216,7 +12785,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 62.992 182.372 90)
+			(at 82.042 182.372 90)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -13225,7 +12794,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 181.61 0)
+			(at 81.28 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13234,7 +12803,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 181.61 0)
+			(at 81.28 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13243,7 +12812,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 62.23 181.61 0)
+			(at 81.28 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13608,7 +13177,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 43.18 191.77 0)
+		(at 62.23 191.77 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13617,7 +13186,7 @@
 		(fields_autoplaced yes)
 		(uuid "a81369a4-d402-4d25-ab0f-577bc743e72b")
 		(property "Reference" "#PWR052"
-			(at 43.18 198.12 0)
+			(at 62.23 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13626,7 +13195,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 43.18 195.58 0)
+			(at 62.23 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13634,7 +13203,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 43.18 191.77 0)
+			(at 62.23 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13643,7 +13212,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 191.77 0)
+			(at 62.23 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13652,7 +13221,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 43.18 191.77 0)
+			(at 62.23 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13678,7 +13247,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ac4be533-624b-445f-8d61-7349425a0352")
@@ -14195,6 +13764,147 @@
 			(project "HydraBreakout"
 				(path "/471da9a7-6733-439f-a41a-8adda926c032"
 					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Fuses:LittelFuse_2920L200")
+		(at 25.4 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ca80822c-c585-4d67-b896-4f2c01d92952")
+		(property "Reference" "F1"
+			(at 29.21 178.816 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2920L200"
+			(at 38.608 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_0603_1608Metric"
+			(at 39.37 277.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/resettable_ptcs/littelfuse_ptc_2920l_datasheet.pdf.pdf"
+			(at 39.37 377.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "PTC 15V POLYFUSE SURF MOUNT 2920 2A"
+			(at 34.036 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "1.25"
+			(at 39.37 577.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "LITTELFUSE"
+			(at 39.37 677.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "2920L200"
+			(at 39.37 777.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "N/A"
+			(at 39.37 877.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Littelfuse/2920L200?qs=Uxl2Bcu%2FyGzAjfW6PRTHVA%3D%3D"
+			(at 39.37 977.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 39.37 1077.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 39.37 1177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "aa3abc8e-1640-49fa-afb1-c767cab707ac")
+		)
+		(pin "1"
+			(uuid "28366ed9-c7fe-4253-8bd9-7f4026906667")
+		)
+		(instances
+			(project "HydraBreakout"
+				(path "/471da9a7-6733-439f-a41a-8adda926c032"
+					(reference "F1")
 					(unit 1)
 				)
 			)
@@ -14742,7 +14452,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:AP2112K-3.3")
-		(at 43.18 184.15 0)
+		(at 62.23 184.15 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14751,7 +14461,7 @@
 		(fields_autoplaced yes)
 		(uuid "e31ae630-b708-4b16-bbde-8e5bc54b6c4d")
 		(property "Reference" "U2"
-			(at 43.18 175.26 0)
+			(at 62.23 175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14759,7 +14469,7 @@
 			)
 		)
 		(property "Value" "AP2112K-3.3"
-			(at 43.18 177.8 0)
+			(at 62.23 177.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14767,7 +14477,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 43.18 175.895 0)
+			(at 62.23 175.895 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14776,7 +14486,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
-			(at 43.18 181.61 0)
+			(at 62.23 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14785,7 +14495,7 @@
 			)
 		)
 		(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
-			(at 43.18 184.15 0)
+			(at 62.23 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14824,7 +14534,7 @@
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e407a91e-0fb0-4df8-8ec5-887af9ec5f7a")
@@ -15351,98 +15061,6 @@
 			(project ""
 				(path "/471da9a7-6733-439f-a41a-8adda926c032"
 					(reference "J6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_02x05_Odd_Even")
-		(at 78.74 254 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f00b21ec-d0d4-42e9-bcfd-a2bfe917ac3b")
-		(property "Reference" "J12"
-			(at 80.01 242.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_02x05_Odd_Even"
-			(at 80.01 245.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_1.00mm:PinSocket_2x05_P1.00mm_Vertical_SMD"
-			(at 78.74 254 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 78.74 254 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 78.74 254 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "91d19678-ca14-4c96-a8a6-db13ef41b577")
-		)
-		(pin "7"
-			(uuid "1e08e9e0-2e95-4211-be0f-57abeef8af9d")
-		)
-		(pin "9"
-			(uuid "6058c1ef-4690-4397-81fc-745a09d15218")
-		)
-		(pin "4"
-			(uuid "51027b87-b034-4114-b421-a66129cdf7fb")
-		)
-		(pin "1"
-			(uuid "f0c1678b-04c7-4b4e-820a-6c582026cfb1")
-		)
-		(pin "8"
-			(uuid "8a5e9d23-e70a-4510-8c6a-c99d8de93d8a")
-		)
-		(pin "2"
-			(uuid "9e62a962-927a-4dda-9b5b-a89aae6ee5ff")
-		)
-		(pin "5"
-			(uuid "92d38b9a-54d2-48d3-be9a-287a768fc8fe")
-		)
-		(pin "6"
-			(uuid "6b5ef874-110c-4097-bcad-c3280fe3a60c")
-		)
-		(pin "10"
-			(uuid "7c43267f-f119-4322-8aee-7457ac7a5ee3")
-		)
-		(instances
-			(project ""
-				(path "/471da9a7-6733-439f-a41a-8adda926c032"
-					(reference "J12")
 					(unit 1)
 				)
 			)

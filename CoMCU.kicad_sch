@@ -2244,6 +2244,131 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+1V1"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+1V1"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+1V1\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+1V1_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+1V1_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GNDD"
 			(power)
 			(pin_numbers
@@ -2505,6 +2630,12 @@
 		(uuid "267b7f48-8857-4711-8542-8b4cfe4ed838")
 	)
 	(junction
+		(at 199.39 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "136a5157-2616-4cea-8b0c-b7d2d7d96774")
+	)
+	(junction
 		(at 90.17 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2515,6 +2646,36 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "80712d67-858b-4bf1-8f69-28a85df001ab")
+	)
+	(junction
+		(at 168.91 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "857521ac-26b2-41d7-bfea-918eebdf678d")
+	)
+	(junction
+		(at 171.45 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "86c34b7c-414f-497b-bc0a-cae585905d96")
+	)
+	(junction
+		(at 173.99 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9d9dff01-d323-4ede-a587-8366e725b11a")
+	)
+	(junction
+		(at 161.29 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bc0af123-55be-4a1c-a492-d0a9922f3b18")
+	)
+	(junction
+		(at 161.29 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e9d1b9db-dc00-432e-b17c-1934c6d9a0c0")
 	)
 	(junction
 		(at 40.64 170.18)
@@ -2529,8 +2690,84 @@
 		(uuid "efbbe3f5-3881-4d3a-9d12-b623c8c28a3f")
 	)
 	(no_connect
+		(at 191.77 96.52)
+		(uuid "079abfb5-3fdb-4d6a-b7a7-f7d837f62567")
+	)
+	(no_connect
+		(at 191.77 109.22)
+		(uuid "09a9cb58-b0c0-4c43-9ae4-1e68f77c37ed")
+	)
+	(no_connect
+		(at 191.77 106.68)
+		(uuid "13225d1e-3fe9-4070-a556-b9a1171d98fa")
+	)
+	(no_connect
+		(at 191.77 99.06)
+		(uuid "3156685e-a723-4e6a-b5d9-3bab58222738")
+	)
+	(no_connect
+		(at 191.77 121.92)
+		(uuid "56ddf873-359d-4bb3-b064-1cdf2f2941cb")
+	)
+	(no_connect
+		(at 191.77 73.66)
+		(uuid "614e6be1-a148-4233-85fe-e62b9f7e2a61")
+	)
+	(no_connect
+		(at 191.77 88.9)
+		(uuid "6b025e5c-d390-4bef-96ae-f38623ae38c9")
+	)
+	(no_connect
+		(at 191.77 104.14)
+		(uuid "79400e99-a14d-4864-9665-f372395ed329")
+	)
+	(no_connect
+		(at 191.77 81.28)
+		(uuid "7c2f1709-828c-4286-9610-ddb1df4704a7")
+	)
+	(no_connect
+		(at 191.77 91.44)
+		(uuid "7e14311e-bac4-45dc-bd9b-678348df55e4")
+	)
+	(no_connect
+		(at 191.77 101.6)
+		(uuid "8335ba83-916c-48a6-b7ce-109e64ee73d7")
+	)
+	(no_connect
+		(at 191.77 68.58)
+		(uuid "8ac20d50-9e53-4455-8e59-28b6f7e58c49")
+	)
+	(no_connect
+		(at 191.77 93.98)
+		(uuid "9ca545cd-2092-4786-a0f7-b7ada2cc4bda")
+	)
+	(no_connect
 		(at 140.97 101.6)
 		(uuid "a398aaf7-8a7d-427b-bfaa-23a5b09be2f2")
+	)
+	(no_connect
+		(at 191.77 86.36)
+		(uuid "cc205a2d-24f8-4a79-9ad0-46a985bf8875")
+	)
+	(no_connect
+		(at 191.77 78.74)
+		(uuid "d9e5e1c1-72b2-44cd-95c7-09b661164787")
+	)
+	(no_connect
+		(at 191.77 71.12)
+		(uuid "ef1da9d6-b737-4817-9aa2-309f11083b6c")
+	)
+	(no_connect
+		(at 191.77 66.04)
+		(uuid "f53c0639-8d85-4719-857e-60e2823337cd")
+	)
+	(no_connect
+		(at 191.77 83.82)
+		(uuid "faf3f7a0-98ff-462f-9a2a-542f2b5d6f3a")
+	)
+	(no_connect
+		(at 191.77 76.2)
+		(uuid "fc5c2a1e-8370-49fd-a69d-a3f4136867a0")
 	)
 	(wire
 		(pts
@@ -2574,6 +2811,16 @@
 	)
 	(wire
 		(pts
+			(xy 168.91 38.1) (xy 171.45 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26aa86c1-7b12-470d-86b1-ad67d98fbe54")
+	)
+	(wire
+		(pts
 			(xy 62.23 160.02) (xy 62.23 162.56)
 		)
 		(stroke
@@ -2594,6 +2841,16 @@
 	)
 	(wire
 		(pts
+			(xy 171.45 38.1) (xy 173.99 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53827711-4f66-4a60-9d98-24e383966dbf")
+	)
+	(wire
+		(pts
 			(xy 40.64 170.18) (xy 48.26 170.18)
 		)
 		(stroke
@@ -2604,6 +2861,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 38.1) (xy 163.83 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63695e67-4fc7-4724-aa18-b9db7f094476")
+	)
+	(wire
+		(pts
 			(xy 248.92 118.11) (xy 248.92 120.65)
 		)
 		(stroke
@@ -2611,6 +2878,26 @@
 			(type default)
 		)
 		(uuid "7355dd92-8024-453d-a918-f318ec1af626")
+	)
+	(wire
+		(pts
+			(xy 173.99 38.1) (xy 176.53 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75f0bc9c-b492-42ad-aa70-416c3e63e613")
+	)
+	(wire
+		(pts
+			(xy 191.77 31.75) (xy 199.39 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85634797-d45e-4b75-8737-d60c1f14586a")
 	)
 	(wire
 		(pts
@@ -2654,6 +2941,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 30.48) (xy 161.29 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f1fc7b0-381f-45df-83eb-99714bbcdf43")
+	)
+	(wire
+		(pts
 			(xy 57.15 165.1) (xy 59.69 165.1)
 		)
 		(stroke
@@ -2664,6 +2961,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 24.13) (xy 161.29 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbca848d-1241-4e28-a7d1-ae9f37741182")
+	)
+	(wire
+		(pts
 			(xy 53.34 160.02) (xy 62.23 160.02)
 		)
 		(stroke
@@ -2671,6 +2978,16 @@
 			(type default)
 		)
 		(uuid "e80ab53a-5175-44c7-b905-916fe1e2e060")
+	)
+	(wire
+		(pts
+			(xy 168.91 24.13) (xy 168.91 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efb620fe-06e1-48df-9c13-c595033d70a9")
 	)
 	(wire
 		(pts
@@ -2792,6 +3109,26 @@
 		)
 		(uuid "8727d5a9-454a-4cd1-bdf5-eb270c593b63")
 	)
+	(label "ADC_ADVV"
+		(at 173.99 38.1 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "8b205d47-84c0-44cc-ae47-aad8745fab83")
+	)
+	(label "ADC_ADVV"
+		(at 199.39 26.67 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b08abedf-9e22-4305-97bd-0867302b66fb")
+	)
 	(label "RP_QSPI_SCLK"
 		(at 80.01 66.04 180)
 		(effects
@@ -2811,6 +3148,26 @@
 			(justify right bottom)
 		)
 		(uuid "b89ef552-4d95-4d7a-987e-db7b88db29eb")
+	)
+	(label "VREG_IN"
+		(at 176.53 38.1 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b8ce055f-0a0f-435a-bd1e-c0f4633bea6a")
+	)
+	(label "VREG_IN"
+		(at 191.77 26.67 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b93f727a-0a9d-4e36-a275-8466d5e9288f")
 	)
 	(label "RP_QSPI_SD3"
 		(at 80.01 76.2 180)
@@ -3669,16 +4026,17 @@
 		)
 	)
 	(symbol
-		(lib_id "HydraBus_1_0_Shield_Template_Rev0-eagle-import:+3V3")
-		(at 168.91 13.97 0)
+		(lib_id "power:GNDD")
+		(at 156.21 30.48 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "106fa9bc-d21a-4201-84c6-4f208b3ab98b")
-		(property "Reference" "#+3V035"
-			(at 168.91 13.97 0)
+		(fields_autoplaced yes)
+		(uuid "0d7bba95-57cc-4c0a-a5bb-acc99e9b1d9f")
+		(property "Reference" "#PWR024"
+			(at 156.21 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3686,17 +4044,16 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 166.624 12.446 0)
+		(property "Value" "GND"
+			(at 156.21 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
 		(property "Footprint" ""
-			(at 168.91 13.97 0)
+			(at 156.21 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3705,7 +4062,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 13.97 0)
+			(at 156.21 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3713,8 +4070,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 168.91 13.97 0)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 156.21 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3723,12 +4080,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "e0b0d04c-ec3d-4c61-a609-936d523ac4df")
+			(uuid "dc434b5a-d190-4a89-b069-5cf41a22f77b")
 		)
 		(instances
 			(project "HydraBreakout"
 				(path "/471da9a7-6733-439f-a41a-8adda926c032/51d65819-145f-4700-b032-dc8487e3033e"
-					(reference "#+3V035")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -3801,6 +4158,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 199.39 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1575ebd5-cc43-4530-b773-ac92de17f178")
+		(property "Reference" "C11"
+			(at 201.93 27.9462 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 201.93 30.4862 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 199.39 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 199.39 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 199.39 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "867df417-c338-42ef-af09-44c66374add7")
+		)
+		(pin "1"
+			(uuid "159fbb94-0195-4273-90fd-d6576cd52e88")
+		)
+		(instances
+			(project "HydraBreakout"
+				(path "/471da9a7-6733-439f-a41a-8adda926c032/51d65819-145f-4700-b032-dc8487e3033e"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "HydraBus_1_0_Shield_Template_Rev0-eagle-import:+3V3")
 		(at 90.17 53.34 0)
 		(unit 1)
@@ -3861,6 +4288,72 @@
 			(project "HydraBreakout"
 				(path "/471da9a7-6733-439f-a41a-8adda926c032/51d65819-145f-4700-b032-dc8487e3033e"
 					(reference "#+3V043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDD")
+		(at 199.39 31.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "350bb26e-0b56-421e-a6ae-3e217f763fd0")
+		(property "Reference" "#PWR027"
+			(at 199.39 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 199.39 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 199.39 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 199.39 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 199.39 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "af3671e5-1ada-45ad-b297-bcb5272e8572")
+		)
+		(instances
+			(project "HydraBreakout"
+				(path "/471da9a7-6733-439f-a41a-8adda926c032/51d65819-145f-4700-b032-dc8487e3033e"
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -4273,6 +4766,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 191.77 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4eafb006-7ac4-405f-8cbe-330b23a96711")
+		(property "Reference" "C10"
+			(at 194.31 27.9462 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1μF"
+			(at 194.31 30.4862 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 191.77 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 191.77 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 191.77 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "cef95bb0-bb5e-4ed1-89a0-c8b064c1d518")
+		)
+		(pin "1"
+			(uuid "1a08c4b1-cb73-4743-973e-fcae1addb69b")
+		)
+		(instances
+			(project "HydraBreakout"
+				(path "/471da9a7-6733-439f-a41a-8adda926c032/51d65819-145f-4700-b032-dc8487e3033e"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 109.22 44.45 90)
 		(unit 1)
@@ -4493,72 +5056,6 @@
 			(project "HydraBreakout"
 				(path "/471da9a7-6733-439f-a41a-8adda926c032/51d65819-145f-4700-b032-dc8487e3033e"
 					(reference "U9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HydraBus_1_0_Shield_Template_Rev0-eagle-import:+3V3")
-		(at 171.45 35.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6ca2c334-c954-4ba2-bb65-c74ea3e41aec")
-		(property "Reference" "#+3V042"
-			(at 171.45 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "RP_3V3"
-			(at 172.212 34.798 90)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 171.45 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 171.45 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 171.45 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "97f10223-db21-4bca-97d8-4fc1ab592aae")
-		)
-		(instances
-			(project "HydraBreakout"
-				(path "/471da9a7-6733-439f-a41a-8adda926c032/51d65819-145f-4700-b032-dc8487e3033e"
-					(reference "#+3V042")
 					(unit 1)
 				)
 			)
@@ -4936,16 +5433,33 @@
 		)
 	)
 	(symbol
-		(lib_id "HydraBus_1_0_Shield_Template_Rev0-eagle-import:+3V3")
-		(at 163.83 13.97 0)
+		(lib_id "Device:C_Small")
+		(at 158.75 30.48 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "853116b8-c40d-4365-8a1b-e28f404a0c7e")
-		(property "Reference" "#+3V034"
-			(at 163.83 13.97 0)
+		(fields_autoplaced yes)
+		(uuid "8d511c80-58be-4835-a12c-69fe9070c83e")
+		(property "Reference" "C9"
+			(at 158.7563 24.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1μF"
+			(at 158.7563 26.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 158.75 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4953,17 +5467,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 161.544 12.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 163.83 13.97 0)
+		(property "Datasheet" "~"
+			(at 158.75 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4971,8 +5476,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 163.83 13.97 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 158.75 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4980,22 +5485,16 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 163.83 13.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+		(pin "2"
+			(uuid "31e89ab7-2b16-44a2-8728-9e582c0883cd")
 		)
 		(pin "1"
-			(uuid "f5fffbc1-b5bf-44f8-bbdd-6aa7d6d4c822")
+			(uuid "9ec820f6-e2c4-4df7-b42b-67d7ae4e69a8")
 		)
 		(instances
-			(project "HydraBreakout"
+			(project ""
 				(path "/471da9a7-6733-439f-a41a-8adda926c032/51d65819-145f-4700-b032-dc8487e3033e"
-					(reference "#+3V034")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -5210,7 +5709,7 @@
 	)
 	(symbol
 		(lib_id "HydraBus_1_0_Shield_Template_Rev0-eagle-import:+3V3")
-		(at 168.91 35.56 0)
+		(at 168.91 21.59 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5218,7 +5717,7 @@
 		(dnp no)
 		(uuid "acd4597d-5ff6-4f68-b2dc-2b489f434af0")
 		(property "Reference" "#+3V041"
-			(at 168.91 35.56 0)
+			(at 168.91 21.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5227,7 +5726,7 @@
 			)
 		)
 		(property "Value" "RP_3V3"
-			(at 169.672 34.798 90)
+			(at 169.672 20.828 90)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -5236,7 +5735,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 168.91 35.56 0)
+			(at 168.91 21.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5245,7 +5744,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 35.56 0)
+			(at 168.91 21.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5254,7 +5753,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 168.91 35.56 0)
+			(at 168.91 21.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5483,6 +5982,138 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDD")
+		(at 140.97 121.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf20e1b1-0f4d-493d-9df3-e0ff0e933f68")
+		(property "Reference" "#PWR026"
+			(at 140.97 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 140.97 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 140.97 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
+			(at 140.97 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8b2ca4c5-d8fd-428d-ac0e-c9d9faa000a2")
+		)
+		(instances
+			(project "HydraBreakout"
+				(path "/471da9a7-6733-439f-a41a-8adda926c032/51d65819-145f-4700-b032-dc8487e3033e"
+					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V1")
+		(at 161.29 24.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cfc5e61f-226c-4a99-b9a3-5621ef572aa9")
+		(property "Reference" "#PWR025"
+			(at 161.29 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "RP+1V1"
+			(at 161.29 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V1\""
+			(at 161.29 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "783d674f-71f3-4b10-b42f-97a08cc5c40b")
+		)
+		(instances
+			(project ""
+				(path "/471da9a7-6733-439f-a41a-8adda926c032/51d65819-145f-4700-b032-dc8487e3033e"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Crystal_GND24_Small")
 		(at 62.23 165.1 90)
 		(unit 1)
@@ -5689,7 +6320,7 @@
 	)
 	(symbol
 		(lib_id "HydraBus_1_0_Shield_Template_Rev0-eagle-import:+3V3")
-		(at 163.83 35.56 0)
+		(at 210.82 22.86 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5697,7 +6328,7 @@
 		(dnp no)
 		(uuid "e67d69d5-bee9-4515-a669-0ea8581016a2")
 		(property "Reference" "#+3V040"
-			(at 163.83 35.56 0)
+			(at 210.82 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5706,7 +6337,7 @@
 			)
 		)
 		(property "Value" "RP_3V3"
-			(at 164.592 34.798 90)
+			(at 211.582 22.098 90)
 			(effects
 				(font
 					(size 1.778 1.5113)
@@ -5715,7 +6346,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 163.83 35.56 0)
+			(at 210.82 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5724,7 +6355,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 35.56 0)
+			(at 210.82 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5733,7 +6364,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 163.83 35.56 0)
+			(at 210.82 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5748,72 +6379,6 @@
 			(project "HydraBreakout"
 				(path "/471da9a7-6733-439f-a41a-8adda926c032/51d65819-145f-4700-b032-dc8487e3033e"
 					(reference "#+3V040")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HydraBus_1_0_Shield_Template_Rev0-eagle-import:+3V3")
-		(at 171.45 13.97 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "fb49f39a-1ebf-4408-a96f-e98ee59f95e6")
-		(property "Reference" "#+3V036"
-			(at 171.45 13.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 169.164 12.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 171.45 13.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 171.45 13.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 171.45 13.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e8557af9-d756-4078-9a44-3a233a29aff1")
-		)
-		(instances
-			(project "HydraBreakout"
-				(path "/471da9a7-6733-439f-a41a-8adda926c032/51d65819-145f-4700-b032-dc8487e3033e"
-					(reference "#+3V036")
 					(unit 1)
 				)
 			)
