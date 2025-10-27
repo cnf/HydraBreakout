@@ -1548,8 +1548,24 @@
 		)
 	)
 	(no_connect
-		(at 214.63 50.8)
+		(at 237.49 76.2)
+		(uuid "098545f7-95a0-4fb3-91ac-4570942cf61a")
+	)
+	(no_connect
+		(at 237.49 50.8)
+		(uuid "52a6f9be-aae2-4b60-a466-b6ea522292df")
+	)
+	(no_connect
+		(at 238.76 106.68)
+		(uuid "c0244550-3e09-4907-9ed9-8e6db6e06dab")
+	)
+	(no_connect
+		(at 215.9 111.76)
 		(uuid "c071ab38-fbe9-47e6-b916-2f3b6c33bd74")
+	)
+	(no_connect
+		(at 237.49 29.21)
+		(uuid "e0c6ba05-4a5d-411f-9dcd-142c095235db")
 	)
 	(wire
 		(pts
@@ -1640,16 +1656,6 @@
 			(type default)
 		)
 		(uuid "ed6a7696-15c2-48c7-88be-f43d516bde42")
-	)
-	(wire
-		(pts
-			(xy 215.9 106.68) (xy 215.9 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc0759c3-95ef-45c5-855e-0f0f4b302696")
 	)
 	(label "PC3"
 		(at 118.11 62.23 270)
@@ -1910,6 +1916,16 @@
 			(justify right bottom)
 		)
 		(uuid "492cc2b7-9a6b-4bdc-af60-83035f7ff533")
+	)
+	(label "HY_GND"
+		(at 237.49 33.02 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "495d9b25-197a-4a73-a0f2-1fe6d5551706")
 	)
 	(label "PA13"
 		(at 222.25 34.29 90)
@@ -3032,7 +3048,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 237.49 29.21 180)
+		(at 237.49 26.67 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3041,7 +3057,7 @@
 		(fields_autoplaced yes)
 		(uuid "0b5e10dc-c7ae-4e7f-ae92-56698677b72e")
 		(property "Reference" "#PWR011"
-			(at 237.49 22.86 0)
+			(at 237.49 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3050,7 +3066,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 237.49 24.13 0)
+			(at 237.49 21.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3058,7 +3074,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 237.49 29.21 0)
+			(at 237.49 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3067,7 +3083,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 29.21 0)
+			(at 237.49 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3076,7 +3092,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 237.49 29.21 0)
+			(at 237.49 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3790,7 +3806,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 214.63 53.34 180)
+		(at 214.63 50.8 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3799,7 +3815,7 @@
 		(fields_autoplaced yes)
 		(uuid "f1418de2-69ca-476f-a3c4-37ddf1aeea0a")
 		(property "Reference" "#PWR014"
-			(at 214.63 49.53 0)
+			(at 214.63 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3807,8 +3823,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V"
-			(at 214.63 58.42 0)
+		(property "Value" "+5VHY"
+			(at 214.63 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3816,7 +3832,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 214.63 53.34 0)
+			(at 214.63 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3825,7 +3841,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 214.63 53.34 0)
+			(at 214.63 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3834,7 +3850,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 214.63 53.34 0)
+			(at 214.63 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3856,7 +3872,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 215.9 106.68 0)
+		(at 212.09 102.87 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3865,7 +3881,7 @@
 		(fields_autoplaced yes)
 		(uuid "fc2ec4bf-27ac-4b17-a6f7-bf14d24ca7eb")
 		(property "Reference" "#PWR010"
-			(at 215.9 110.49 0)
+			(at 212.09 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3874,7 +3890,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 215.9 101.6 0)
+			(at 212.09 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3882,7 +3898,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 215.9 106.68 0)
+			(at 212.09 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3891,7 +3907,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 106.68 0)
+			(at 212.09 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3900,7 +3916,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 215.9 106.68 0)
+			(at 212.09 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)

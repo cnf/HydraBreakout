@@ -37,9 +37,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": true,
         "pads": {
-          "drill": 0.6,
-          "height": 2.1,
-          "width": 1.0
+          "drill": 0.0,
+          "height": 0.62,
+          "width": 0.56
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -205,9 +205,9 @@
         "diff_pair_skew_defaults": {
           "corner_radius_percentage": 80,
           "corner_style": 1,
-          "max_amplitude": 1.0,
+          "max_amplitude": 4.0,
           "min_amplitude": 0.2,
-          "single_sided": false,
+          "single_sided": true,
           "spacing": 0.6
         },
         "single_track_defaults": {
@@ -518,7 +518,7 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)"
       },
       {
-        "name": "DCDC",
+        "name": "5V",
         "pcb_color": "rgba(255, 0, 13, 0.600)",
         "priority": 6,
         "schematic_color": "rgba(0, 0, 0, 0.000)"
@@ -601,7 +601,7 @@
         "pattern": "+3.3V"
       },
       {
-        "netclass": "DCDC",
+        "netclass": "5V",
         "pattern": "+3V8"
       },
       {
@@ -635,6 +635,14 @@
       {
         "netclass": "1V1",
         "pattern": "*+1V1"
+      },
+      {
+        "netclass": "5V",
+        "pattern": "*VUSB"
+      },
+      {
+        "netclass": "5V",
+        "pattern": "*VBUS"
       }
     ]
   },
